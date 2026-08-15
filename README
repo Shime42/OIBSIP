@@ -1,0 +1,48 @@
+# Simple Calculator
+
+A basic calculator built with HTML, CSS, and JavaScript. It supports the four standard operations, decimals, clearing, and deleting the last entered character.
+
+## Features
+
+- **Digits 0–9** — enter numbers
+- **Decimal point (`.`)** — enter decimal values
+- **Operators (`+`, `-`, `*`, `/`)** — basic arithmetic
+- **`=`** — evaluate the expression and show the result
+- **`C`** — clear the display
+- **`DEL`** — delete the last character entered
+
+## Project structure
+
+```
+.
+├── index.html   # Markup — display and button layout
+├── style.css    # Styling for the calculator and buttons
+└── script.js    # Logic for input handling and calculation
+```
+
+## How it works
+
+- Each button has a class (`number`, `operator`, `decimal`, `clear`, `delete`, `equal`) that `script.js` uses to decide what to do when it's clicked.
+- Clicking a number or operator appends it to the `#display` input.
+- `C` resets the display to empty.
+- `DEL` removes the last character from the display.
+- `=` evaluates the current expression and shows the result in the display.
+
+## Getting started
+
+No build step or dependencies are required.
+
+1. Make sure `index.html`, `style.css`, and `script.js` are in the same folder.
+2. Open `index.html` in a browser.
+
+## Notes
+
+- The display field is read-only, so all input must come from the on-screen buttons.
+- If `script.js` uses `eval()` to compute results, keep in mind this is fine for a personal/learning project but isn't recommended for production apps that handle untrusted input — a small expression parser is a safer alternative.
+
+## Possible improvements
+
+- Keyboard support for entering numbers and operators
+- Handling of invalid expressions (e.g. trailing operators, division by zero)
+- Percentage (`%`) and sign-toggle (`±`) buttons
+- Calculation history
