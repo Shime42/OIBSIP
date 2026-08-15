@@ -1,0 +1,48 @@
+# To-Do App
+
+A simple to-do list app that lets you add tasks and track them as pending or completed.
+
+## Features
+
+- **Add tasks** — type into the input field and click "Add Task"
+- **Pending Tasks list** — shows tasks not yet completed, with a live count
+- **Completed Tasks list** — shows finished tasks, with a live count
+- **Empty states** — "No pending tasks." / "No completed tasks." messages shown when a list is empty
+
+## Project structure
+
+```
+.
+├── index.html   # Markup — input area and pending/completed sections
+├── style.css    # Styling (referenced, not included here)
+└── script.js    # Logic — adding tasks, toggling completion, updating counts
+```
+
+## How it works
+
+- `#taskInput` holds the text for a new task; `#addBtn` triggers adding it.
+- `script.js` is expected to:
+  - Read the input value, create a new task item, and append it to `#pendingList`.
+  - Update `#pendingCount` and `#completedCount` whenever a task is added, completed, or removed.
+  - Show/hide `#pendingEmpty` and `#completedEmpty` based on whether their respective lists have items.
+  - Likely give each task item a way to mark it complete (moving it from `#pendingList` to `#completedList`) and possibly a way to delete it.
+
+## Getting started
+
+No build step or dependencies are required.
+
+1. Make sure `index.html`, `style.css`, and `script.js` are in the same folder.
+2. Open `index.html` in a browser.
+
+## Notes
+
+- The input has no `required` attribute or visible validation, so `script.js` should guard against adding empty/blank tasks.
+- Tasks aren't persisted in the markup itself — if you want them to survive a page refresh, `script.js` would need to save state to `localStorage` and reload it on page load.
+
+## Possible improvements
+
+- Persist tasks with `localStorage`
+- Add a delete button per task
+- Add an "Edit task" option
+- Add keyboard support (press Enter to add a task)
+- Add a "Clear completed" button
