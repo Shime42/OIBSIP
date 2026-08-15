@@ -1,0 +1,45 @@
+# Dr. A.P.J. Abdul Kalam — Tribute Page
+
+A single-page HTML/CSS tribute site honoring Dr. A.P.J. Abdul Kalam, India's "Missile Man" and 11th President.
+
+## Features
+
+- **Hero section** — name and tagline banner
+- **Image section** — portrait photo
+- **Biography** — four-paragraph overview of his life and legacy
+- **Key Achievements timeline** — ordered list of major life events (1931–2015)
+- **Quote section** — a well-known Kalam quote in a blockquote
+- **Footer** — image and content source attribution
+
+## Project structure
+
+```
+.
+├── index.html   # Page markup and content
+└── style.css    # Styling (referenced, not included here)
+```
+
+## How it works
+
+This is a static, content-only page — there's no JavaScript. Each section is a plain `<section>` with a class (`hero`, `image-section`, `bio`, `timeline`, `quote`) that `style.css` can target to control layout, spacing, colors, and typography.
+
+## Getting started
+
+No build step or dependencies are required.
+
+1. Make sure `index.html` and `style.css` are in the same folder.
+2. Open `index.html` in a browser.
+
+> Note: the portrait image is loaded from a live Wikimedia Commons URL, so it requires an internet connection to display.
+
+## Attribution
+
+- Image: Wikimedia Commons
+- Biographical content: adapted from publicly available information on Wikipedia and Britannica
+
+## Possible improvements
+
+- Add a `style.css` if one doesn't exist yet, with responsive layout for mobile screens
+- Add alt-text-friendly captions under the image
+- Link footer sources directly (Wikimedia Commons, Wikipedia, Britannica)
+- Add a table of contents or nav for jumping between sections
